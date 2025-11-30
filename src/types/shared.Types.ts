@@ -1,0 +1,1 @@
+export type Tloading =  'idle' | 'loading' | 'succeeded' | 'failed'
